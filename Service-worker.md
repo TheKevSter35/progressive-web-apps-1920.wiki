@@ -12,6 +12,7 @@ First type of caching is to pre-cache assets during installation. assets like HT
 
 Second type of caching act as a fallback for offline access
 
+Service worker can also be used for Push Notifications
 
 ### Register a service worker 
 
@@ -83,3 +84,5 @@ source
 
 [https://www.youtube.com/watch?v=jVfXiv03y5c](https://www.youtube.com/watch?v=jVfXiv03y5c)   
 [https://www.youtube.com/watch?v=ksXwaWHCW6k](https://www.youtube.com/watch?v=ksXwaWHCW6k)
+
+https://developers.google.com/web/updates/2015/03/push-notifications-on-the-open-web
