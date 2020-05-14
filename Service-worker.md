@@ -60,7 +60,7 @@ self.addEventListener('install', event => {
 
 
 ## Activate
-
+This fires once the old service worker is gone, and your new service worker is able to control clients
 ```js
 self.addEventListener('activate', event => {
     console.log('Activated service worker!')
@@ -93,6 +93,8 @@ Here we've defined our ```fetch``` event and within ```event.respondWith()```, w
 
 
 #### source
+
+https://developers.google.com/web/fundamentals/primers/service-workers/lifecycle#top_of_page
 
 https://nl.wikipedia.org/wiki/Transport_Layer_Security
 
