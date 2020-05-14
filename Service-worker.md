@@ -2,7 +2,7 @@
 
 A service worker is a client-side programmable proxy between your web app and the outside world. It gives you fine control over network requests. Like native apps they cache stuff first and than go to the network (This pattern is called offline first. ) so if you go offline you can still use the app that is cached.
 
-The primary uses for service workers are to act as a caching agent, to handle network requests and to store content for offline use.
+The primary uses for service workers are to act as a caching agent, to handle network requests and to store content for offline use. and it can be used for Push Notifications.
 
 Service workers depend on 2 APIs to work effectively- **Fetch**: retrieve content from the network, **Cache**: content storage for application data. This cache is independent from the browser cache
 
@@ -12,7 +12,6 @@ First type of caching is to pre-cache assets during installation. assets like HT
 
 Second type of caching act as a fallback for offline access
 
-Service worker can also be used for Push Notifications
 
 ### Register a service worker 
 
