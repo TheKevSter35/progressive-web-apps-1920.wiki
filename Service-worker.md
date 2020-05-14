@@ -17,7 +17,7 @@ Second type of caching act as a fallback for offline access
 
 ### Register a service worker 
 
-To install a service worker you need to start the process by registering it in page. This tells the browser where the service worekr file lives.
+To install a service worker you need to start the process by registering it in page. This tells the browser where the service worker file lives.
 
 With the ```if``` statement it checks if the browser support it or not. 
 
