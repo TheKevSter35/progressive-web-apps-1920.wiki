@@ -57,6 +57,17 @@ self.addEventListener('install', event => {
 })
 
 ```
+
+
+## Activate
+
+```js
+self.addEventListener('activate', event => {
+    console.log('Activated service worker!')
+   ....
+
+})
+```
 ### Cache and return requests
 Now the service worker is installed you wan to return one of your cache responses. 
 
