@@ -4,7 +4,7 @@ A service worker is a client-side programmable proxy between your web app and th
 
 The primary uses for service workers are to act as a caching agent, to handle network requests and to store content for offline use. and it can be used for Push Notifications.
 
-Service workers are only available on secure origins served through TLS (Transport Layer Security: ecryption protocol to protect the communication between computers)
+Service workers are only available on secure origins served through TLS (Transport Layer Security: ecryption protocol to protect the communication between computers). using the HTTPS Protocol
 
 Service workers depend on 2 APIs to work effectively- **Fetch**: retrieve content from the network, **Cache**: content storage for application data. This cache is independent from the browser cache
 
