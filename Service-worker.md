@@ -4,6 +4,8 @@ A service worker is a client-side programmable proxy between your web app and th
 
 The primary uses for service workers are to act as a caching agent, to handle network requests and to store content for offline use. and it can be used for Push Notifications.
 
+Service workers are only available on secure origins served through TLS (Transport Layer Security: ecryption protocol to protect the communication between computers)
+
 Service workers depend on 2 APIs to work effectively- **Fetch**: retrieve content from the network, **Cache**: content storage for application data. This cache is independent from the browser cache
 
 Service worker enables applications to control network requests, cache those requests to improve performance, to provide access to offline content. By caching asset will make the content load faster under different network conditions (like 3g or very very slow internet)
@@ -80,7 +82,7 @@ Here we've defined our ```fetch``` event and within ```event.respondWith()```, w
 
 
 source
-
+https://nl.wikipedia.org/wiki/Transport_Layer_Security
 [https://www.youtube.com/watch?v=jVfXiv03y5c](https://www.youtube.com/watch?v=jVfXiv03y5c)   
 [https://www.youtube.com/watch?v=ksXwaWHCW6k](https://www.youtube.com/watch?v=ksXwaWHCW6k)
 
