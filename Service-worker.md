@@ -59,7 +59,7 @@ self.addEventListener('install', event => {
 ```
 
 
-## Activate
+### Activate
 This fires once the old service worker is gone, and your new service worker is able to control clients
 ```js
 self.addEventListener('activate', event => {
